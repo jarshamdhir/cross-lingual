@@ -1,0 +1,13 @@
+{
+  "embeddings": [
+    {
+      "tensorName": "PA-EN aligned (top 1000)",
+      "tensorShape": [
+        1000,
+        300
+      ],
+      "tensorPath": "https://raw.githubusercontent.com/jarshamdhir/cross-lingual/master/docs/projector/vectors.tsv",
+      "metadataPath": "https://raw.githubusercontent.com/jarshamdhir/cross-lingual/master/docs/projector/metadata.tsv"
+    }
+  ]
+}

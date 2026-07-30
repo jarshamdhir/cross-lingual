@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PA-EN Cross-lingual Embeddings</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      max-width: 42rem;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      line-height: 1.5;
+      color: #1a1a1a;
+    }
+    h1 { font-size: 1.5rem; }
+    a.btn {
+      display: inline-block;
+      background: #1a73e8;
+      color: #fff;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    a.btn:hover { background: #1558b0; }
+    code { background: #f4f4f4; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+    .hint { color: #555; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <h1>Punjabi–English word embeddings</h1>
+  <p>
+    Explore how Punjabi and English words sit in a shared vector space after alignment.
+    This view shows the 1,000 most frequent words (500 per language). Punjabi vectors
+    have been mapped into English space so translation pairs should appear close together.
+  </p>
+  <p><a class="btn" href="https://projector.tensorflow.org/?config=https%3A%2F%2Fraw.githubusercontent.com%2Fjarshamdhir%2Fcross-lingual%2Fmaster%2Fdocs%2Fprojector%2Fconfig.json">Open interactive visualization</a></p>
+  <p class="hint">
+    Tips: use <strong>Color by → Language</strong> to tell English and Punjabi apart,
+    search for a word in the search box, or read the <code>Translation</code> column
+    in metadata to jump between pairs.
+  </p>
+</body>
+</html>
